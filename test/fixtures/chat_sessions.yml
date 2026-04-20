@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  telegram_chat_id: 1
+  telegram_user_id: 1
+  status: MyString
+  context_summary: MyText
+  last_message_at: 2026-04-20 16:35:22
+  project: one
+  current_task: one
+
+two:
+  telegram_chat_id: 1
+  telegram_user_id: 1
+  status: MyString
+  context_summary: MyText
+  last_message_at: 2026-04-20 16:35:22
+  project: two
+  current_task: two

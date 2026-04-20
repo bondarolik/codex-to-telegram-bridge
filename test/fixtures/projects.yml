@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  slug: MyString
+  local_path: MyString
+  default_branch: MyString
+  active: false
+  codex_mode: MyString
+
+two:
+  name: MyString
+  slug: MyString
+  local_path: MyString
+  default_branch: MyString
+  active: false
+  codex_mode: MyString

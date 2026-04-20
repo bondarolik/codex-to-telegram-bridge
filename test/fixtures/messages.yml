@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  role: MyString
+  source: MyString
+  body: MyText
+  telegram_message_id: 1
+  metadata: 
+  chat_session: one
+  task: one
+
+two:
+  role: MyString
+  source: MyString
+  body: MyText
+  telegram_message_id: 1
+  metadata: 
+  chat_session: two
+  task: two

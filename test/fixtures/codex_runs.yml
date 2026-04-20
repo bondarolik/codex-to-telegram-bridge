@@ -1,0 +1,37 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  status: MyString
+  prompt_body: MyText
+  final_report: MyText
+  raw_output: MyText
+  error_output: MyText
+  codex_session_id: MyString
+  working_directory: MyString
+  branch_name: MyString
+  files_changed_count: 1
+  metadata: 
+  started_at: 2026-04-20 16:50:26
+  finished_at: 2026-04-20 16:50:26
+  chat_session: one
+  task: one
+  project: one
+  message: one
+
+two:
+  status: MyString
+  prompt_body: MyText
+  final_report: MyText
+  raw_output: MyText
+  error_output: MyText
+  codex_session_id: MyString
+  working_directory: MyString
+  branch_name: MyString
+  files_changed_count: 1
+  metadata: 
+  started_at: 2026-04-20 16:50:26
+  finished_at: 2026-04-20 16:50:26
+  chat_session: two
+  task: two
+  project: two
+  message: two
