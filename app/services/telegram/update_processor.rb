@@ -12,10 +12,25 @@ module Telegram
         telegram_user_id: telegram_user_id
       ).call
 
-      Messages::CreateFromTelegram.new(
+      message = Messages::CreateFromTelegram.new(
         chat_session: chat_session,
         payload: payload
       ).call
+
+      response_text = Commands::Router.new(
+        chat_session: chat_session,
+        message: message
+      ).call
+
+      Messages::CreateAssistant.new(
+        chat_session: chat_session,
+        text: response_text
+      ).call
+
+      Telegram::Client.new.send_message(
+        chat_id: telegram_id,
+        text: response_text
+      )
     end
 
     private
