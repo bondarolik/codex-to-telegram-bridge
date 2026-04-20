@@ -16,7 +16,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_04_20_195321) do
     t.datetime "created_at", null: false
     t.integer "current_task_id"
     t.datetime "last_message_at"
-    t.integer "project_id", null: false
+    t.integer "project_id"
     t.string "status", default: "active", null: false
     t.integer "telegram_chat_id", limit: 8, null: false
     t.integer "telegram_user_id", limit: 8, null: false
@@ -69,7 +69,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_04_20_195321) do
     t.json "metadata", default: {}
     t.string "role", null: false
     t.string "source", null: false
-    t.integer "task_id", null: false
+    t.integer "task_id"
     t.integer "telegram_message_id", limit: 8
     t.datetime "updated_at", null: false
     t.index ["chat_session_id", "created_at"], name: "index_messages_on_chat_session_id_and_created_at"

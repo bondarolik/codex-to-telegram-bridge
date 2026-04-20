@@ -6,7 +6,7 @@ class CreateChatSessions < ActiveRecord::Migration[8.1]
       t.string :status
       t.text :context_summary
       t.datetime :last_message_at
-      t.references :project, null: false, foreign_key: true
+      t.references :project, null: true, foreign_key: true
       t.references :current_task, null: true, foreign_key: { to_table: :tasks }
 
       t.timestamps
